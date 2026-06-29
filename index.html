@@ -179,7 +179,7 @@ nav {
 .hero-left {
   display: flex; flex-direction: column; justify-content: space-between;
   padding: clamp(60px, 10vh, 120px) 64px clamp(60px, 10vh, 120px);
-  background: var(--bg2);
+  background: var(--bg2); overflow: visible;
 }
 .hero-name {
   font-family: 'Playfair Display', serif;
@@ -187,9 +187,10 @@ nav {
   font-size: var(--t-hero);
   line-height: .88; letter-spacing: -.04em;
   color: var(--text); margin-top: 20px;
+  overflow: visible;
 }
 .hero-name span { display: block; }
-.hero-name .indent { padding-left: 3.5rem; }
+.hero-name .indent { padding-left: 7rem; white-space: nowrap; }
 .hero-disciplines {
   display: flex; align-items: center; justify-content: space-between;
   margin-top: 32px; flex-wrap: nowrap; width: 100%;
