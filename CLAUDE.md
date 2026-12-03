@@ -9,7 +9,8 @@ Marina Sannes's marketing and communications portfolio. Static site on GitHub Pa
 - One folder per route, each with an `index.html`: `/`, `/work/`, `/work/gamma-phi-beta/`, `/work/medikeeper/`, `/work/web-redesign-seo/`, `/work/chiara-project/`, `/writing/`, `/about/`, `/contact/`. Paths are root-absolute (`/styles.css`).
 - Never put base64 images in HTML. Images live in `assets/` as files.
 - No analytics, trackers or third-party requests. Fonts are self-hosted in `assets/fonts/`.
-- Email never appears as plain text; `[data-mail]` buttons build the mailto link in `main.js`.
+- SEO files: `robots.txt`, `sitemap.xml` (update `lastmod` and add new routes), `404.html`. Social previews: `assets/og/*.jpg` (1200x630), one per case study plus `home.jpg` for the other pages.
+- Email never appears as plain text in the HTML source; `[data-mail]` buttons build the mailto link and `[data-mail-text]` / `[data-mail-copy]` show and copy the address, all assembled in `main.js`.
 - Accessible and responsive: semantic HTML, alt text, visible keyboard focus, labeled controls, works down to 320 px.
 
 ## Assets
@@ -21,7 +22,7 @@ Marina Sannes's marketing and communications portfolio. Static site on GitHub Pa
 - When the same asset exists twice, use the best-quality original and make one optimized copy.
 
 ## Copy rules (hard)
-- Copy and numbers come exactly from the canvas and the handoff docs. Do not add or change any claim.
+- Copy and numbers come from the canvas and the handoff docs, as revised in the Dec. 3, 2026 audit pass (PR "Audit fixes"); the repo's current copy now wins over the canvas wording. Do not add or change any claim.
 - No cum laude, no GPA. B.A. Journalism, Emphasis in Public Relations; Minor in Cultural Proficiency; SDSU, finished in three years.
 - No paid advertising claims. No invented or inflated metrics. No French.
 - No underperformance callouts.
