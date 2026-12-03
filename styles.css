@@ -487,3 +487,25 @@ figcaption { font-size: 16px; letter-spacing: .1em; text-transform: uppercase; c
   .bar-row { grid-template-columns: minmax(0, 1fr) 72px; gap: 6px 16px; }
   .bar-label { grid-column: 1 / -1; }
 }
+
+/* ----- Case study 04 (Chiara Project): trailer band, slides ----- */
+.case-tagline--680 { max-width: 680px; }
+.results--240 { grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); }
+.result-num--40 { font-size: 40px; line-height: 1.1; }
+.doc-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 40px 56px; align-items: center; }
+.doc-video { margin: 0; display: flex; flex-direction: column; gap: 8px; }
+.doc-video video {
+  width: 100%; height: auto; display: block; border-radius: 18px; background: #12161B;
+  box-shadow: 0 30px 50px -28px rgba(40, 55, 70, .5);
+}
+.doc-video figcaption { color: var(--ink-2); }
+.doc-text { display: flex; flex-direction: column; gap: 20px; }
+.doc-text p { margin: 0; font-size: 16px; line-height: 1.6; }
+.brief-cols--16 > div { gap: 20px; }
+.brief-cols--16 p { font-size: 16px; }
+.slides { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 24px; align-items: start; }
+.slides figure { margin: 0; display: flex; flex-direction: column; gap: 10px; }
+.slides img { width: 100%; height: auto; display: block; border-radius: 14px; box-shadow: 0 24px 40px -26px rgba(40, 55, 70, .45); }
+.slides figcaption { color: var(--muted); }
+.link-row { margin: 28px 0 0; display: flex; flex-wrap: wrap; gap: 28px; }
+.visit-link--15 { font-size: 15px; }
