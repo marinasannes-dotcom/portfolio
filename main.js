@@ -3,11 +3,52 @@
 
   /* Email: built on click so the address never sits in the page as text */
   var parts = ["marinasannes", "icloud.com"];
+  var address = parts.join("@");
   document.querySelectorAll("[data-mail]").forEach(function (btn) {
     btn.addEventListener("click", function () {
-      window.location.href = "mail" + "to:" + parts.join("@");
+      window.location.href = "mail" + "to:" + address;
     });
   });
+
+  /* Contact page: show the address (assembled here, never in the HTML) and a copy button */
+  document.querySelectorAll("[data-mail-text]").forEach(function (el) {
+    el.textContent = address;
+    el.hidden = false;
+  });
+  var status = document.querySelector("[data-mail-status]");
+  document.querySelectorAll("[data-mail-copy]").forEach(function (btn) {
+    btn.hidden = false;
+    btn.addEventListener("click", function () {
+      var done = function () { if (status) status.textContent = "Email address copied."; };
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(address).then(done, function () { selectAddress(); });
+      } else {
+        selectAddress();
+      }
+    });
+  });
+  function selectAddress() {
+    var el = document.querySelector("[data-mail-text]");
+    if (!el) return;
+    var range = document.createRange();
+    range.selectNodeContents(el);
+    var sel = window.getSelection();
+    sel.removeAllRanges();
+    sel.addRange(range);
+    if (status) status.textContent = "Address selected; press Ctrl+C or Command+C to copy.";
+  }
+
+  /* Open an inline document when the page is loaded with its link, e.g. #white-paper-release */
+  function openFromHash() {
+    if (!location.hash) return;
+    var target = document.getElementById(location.hash.slice(1));
+    if (target && target.tagName === "DETAILS") {
+      target.open = true;
+      target.scrollIntoView();
+    }
+  }
+  openFromHash();
+  window.addEventListener("hashchange", openFromHash);
 
   /* Carousel: shows a window of items and loops one step per click */
   document.querySelectorAll("[data-carousel]").forEach(function (root) {

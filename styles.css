@@ -603,3 +603,36 @@ figcaption { font-size: 16px; letter-spacing: .1em; text-transform: uppercase; c
 @media (max-width: 860px) {
   .ct-row { grid-template-columns: 1fr; gap: 8px; }
 }
+
+/* ----- Audit pass (Dec. 3, 2026) ----- */
+/* Home hero buttons */
+.cta-row { margin: 32px 0 0; display: flex; flex-wrap: wrap; gap: 14px 16px; }
+.btn {
+  display: inline-block; padding: 14px 24px; border: 1px solid var(--ink); border-radius: 999px;
+  font: 500 15px var(--sans); letter-spacing: .08em; text-transform: uppercase; color: var(--ink); text-decoration: none;
+}
+.btn:hover { background: #F2F4F6; color: var(--ink); }
+.btn--solid { background: var(--cherry); border-color: var(--cherry); color: #FAFBFB; }
+.btn--solid:hover { background: var(--cherry-dark); border-color: var(--cherry-dark); color: #fff; }
+.btn:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+/* Home: Now and Toolkit sit above the logos; logos are a quieter strip */
+.work .now-toolkit { margin-top: 44px; }
+.partners { margin-top: 64px; }
+.logo-grid li { height: 78px; }
+.logo-grid img { max-width: 132px; max-height: 46px; }
+/* Gamma Phi Beta: label for campaign-wide results */
+.results-label { margin: 0 0 4px; font-family: var(--sans); font-size: 15px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+/* Gallery images show a neutral block while loading instead of an empty gap */
+.masonry img, .graphic-grid img, .three img { background: #E2E5E9; }
+/* Writing: what each sample shows */
+.wr-skill { color: var(--ink-2); font-size: 14px; letter-spacing: .12em; }
+/* Contact: visible, copyable email and work links */
+.ct-email { font-family: var(--serif); font-weight: 500; font-size: 26px; color: var(--ink); user-select: all; overflow-wrap: anywhere; }
+.ct-copy-btn {
+  font: 500 15px var(--sans); letter-spacing: .08em; text-transform: uppercase; color: var(--ink);
+  background: none; border: 1px solid var(--ink); padding: 13px 22px; border-radius: 999px; cursor: pointer;
+}
+.ct-copy-btn:hover { background: #F2F4F6; }
+.ct-copy-btn:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+.ct-note:empty { display: none; }
+.ct-work { display: flex; flex-direction: column; gap: 8px; font-size: 17px; }
