@@ -568,3 +568,36 @@ figcaption { font-size: 16px; letter-spacing: .1em; text-transform: uppercase; c
 @media (max-width: 640px) {
   .wr-item > .acc-bar { flex-direction: column; align-items: flex-start; gap: 14px; }
 }
+
+/* ----- Résumé and Contact ----- */
+.ct-section { padding-bottom: 88px; }
+.ct-list { margin: 0; border-bottom: 1px solid var(--rule); }
+.ct-row { display: grid; grid-template-columns: 160px minmax(0, 1fr); gap: 32px; padding: 22px 0; border-top: 1px solid var(--rule); align-items: baseline; }
+.ct-label { font-size: 16px; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+.ct-value { margin: 0; }
+.ct-mail { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 24px; }
+.ct-mail-btn {
+  font: 500 15px var(--sans); letter-spacing: .08em; text-transform: uppercase; color: #FAFBFB;
+  background: var(--cherry); border: 0; padding: 14px 24px; border-radius: 999px; cursor: pointer;
+}
+.ct-mail-btn:hover { background: #2A0A13; }
+.ct-mail-btn:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+.ct-note { font-size: 15px; color: var(--muted); }
+.ct-big { font-family: var(--serif); font-size: 26px; overflow-wrap: anywhere; }
+.ct-big a { color: var(--ink); }
+.ct-resume { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 36px 56px; align-items: start; }
+.ct-h3 { margin: 0 0 10px; }
+.ct-text { margin: 0; font-size: 18px; line-height: 1.55; }
+.ct-download { display: flex; flex-direction: column; gap: 16px; align-items: flex-start; }
+.ct-download .ct-h3 { margin: 0; }
+.ct-btn {
+  display: inline-block; padding: 14px 24px; border: 1px solid var(--ink); border-radius: 999px;
+  font-size: 15px; letter-spacing: .08em; text-transform: uppercase; color: var(--ink); text-decoration: none;
+}
+.ct-btn:hover { background: #F2F4F6; color: var(--ink); }
+.ct-about { font-size: 16px; }
+.footer-soft-link { color: var(--footer-soft); font-size: 15px; }
+.footer-soft-link:hover { color: #fff; }
+@media (max-width: 860px) {
+  .ct-row { grid-template-columns: 1fr; gap: 8px; }
+}
