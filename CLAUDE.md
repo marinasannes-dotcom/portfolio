@@ -39,8 +39,8 @@ Marina Sannes's marketing and communications portfolio. Static site on GitHub Pa
 
 ## Design tokens (V10, "Sea Glass")
 - Ground: #FCFCFD to #EEF0F2 to #E2E5E9 gradient with a white glow top right. Footer #2A3744.
-- Ink #1B2027; secondary text #2F3945 and #46505C; rules #A8AEB5.
+- Ink #1B2027; secondary text #232B35 and #3A4450 (darkened for readability); rules #A8AEB5.
 - Accent: black cherry #4A1222, for metrics, labels and the one italic accent word in a heading.
-- Type: Bodoni Moda (headings, italic accent word), Inter Tight (body). Headlines cap at 64 px; labels 16 px; buttons 15 px.
+- Type: Playfair Display at weight 500 (headings, italic accent word), Inter Tight at 450 (body; paragraphs 17 px). Bodoni Moda was replaced Dec. 3, 2026 because its hairlines were too thin to read. Headlines cap at 64 px; labels 16 px; buttons 15 px.
 - Layout: 1320 px content column; side padding 40 px, 22 px under 640 px wide.
 - No hero photo, no floating bubbles or decorations.
