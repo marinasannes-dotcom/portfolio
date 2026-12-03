@@ -1,33 +1,46 @@
 # marinasannes.com
 
-Marina Sannes's creative marketing portfolio. Static site on GitHub Pages (custom domain in `CNAME`). No build step; plain HTML, CSS and a little JS.
+Marina Sannes's marketing and communications portfolio. Static site on GitHub Pages (custom domain in `CNAME`). No build step and no framework: plain HTML, one shared stylesheet (`styles.css`) and a little vanilla JS (`main.js`).
 
 ## Work rules
-- Design came first as a mock (Claude Design canvas "marinasannes.com V10 mock"). Match it; do not redesign without asking.
+- Design source: Claude Design canvas "marinasannes.com V10 mock" (https://claude.ai/artifact/3adbHUTUQgApzLb6W4TbqS, version 1796323048-83f0). Every page matches its canvas page in layout, copy, spacing and behavior. Do not redesign without asking.
+- Supporting docs (Career project): portfolio-v10-build-handoff.md and portfolio-v10-changes-dec3.md (the changes doc wins on conflicts).
 - Work on a branch, never `main`. Push the branch and open a PR; Marina merges.
-- Keep the site one static page per route (`index.html`, `writing/`, `about/`) with case studies driven from one data object so a copy change never needs a layout change.
+- One folder per route, each with an `index.html`: `/`, `/work/`, `/work/gamma-phi-beta/`, `/work/medikeeper/`, `/work/web-redesign-seo/`, `/work/chiara-project/`, `/writing/`, `/about/`, `/contact/`. Paths are root-absolute (`/styles.css`).
 - Never put base64 images in HTML. Images live in `assets/` as files.
+- No analytics, trackers or third-party requests. Fonts are self-hosted in `assets/fonts/`.
+- Email never appears as plain text; `[data-mail]` buttons build the mailto link in `main.js`.
+- Accessible and responsive: semantic HTML, alt text, visible keyboard focus, labeled controls, works down to 320 px.
+
+## Assets
+- Source: Google Drive "Portfolio Assets" (id 14EjaN4ckWpfP2aknT698N5zSiw5AH4mR). The canvas is for design and placement only.
+- Exceptions that come from the canvas: folder covers crystal (case 01), ink (case 03) and croc (case 04); the résumé PDF; the case 03 screenshots of sarahsanneslaw.com. Teal folder cover (case 02) comes from Drive (folder-teal-circles.png).
+- Résumé: `assets/docs/marina-sannes-resume.pdf` (one page, Times New Roman, PDF title "Marina Sannes Resume"). Never use Drive's older marina-sannes-resume.pdf.
+- Logos and folder covers: transparent PNG. No color added or removed, except to make a background transparent. Logos keep their brand colors.
+- Photos: JPEG about q85, max 2000 px wide, never cropped (contain, never cover).
+- When the same asset exists twice, use the best-quality original and make one optimized copy.
 
 ## Copy rules (hard)
-- Only claim what is verified. Source of truth: the Career project's `claude/linkedin-final-profile.md` and `claude/portfolio-v10-plan.md`.
+- Copy and numbers come exactly from the canvas and the handoff docs. Do not add or change any claim.
 - No cum laude, no GPA. B.A. Journalism, Emphasis in Public Relations; Minor in Cultural Proficiency; SDSU, finished in three years.
 - No paid advertising claims. No invented or inflated metrics. No French.
 - No underperformance callouts.
 - Roya.com: one "Now" line and an About timeline entry only. No Roya stats, client names or counts.
-- Conscious Living PR: About timeline and résumé only. No MOST or CEOMOM claims.
+- Conscious Living PR: About timeline and résumé only.
 - Conferences were presented virtually. Say so.
-- Partner logos stay transparent and uncolored.
+- Case 03: no outcomes or rankings claims; no "best, expert, specialist"; no testimonials.
 - AP style; semicolons welcome; em dashes and hyphens only when grammatically correct.
 
 ## Verified numbers
-- Gamma Phi Beta: 6.01M views, 277K shares, 99.2% non-follower reach, Instagram 21,800 to 33,000 (+51%), TikTok 8,000 to 11,042 (+38%), Edikted collab Reel 454,551 views and 2,921 shares.
-- MediKeeper: 399 syndicated pickups on the white paper release; Inc. Magazine then covered it.
+- Gamma Phi Beta (GphiChella): 6.01M views, 277K shares, 99.2% non-follower reach; Instagram 21,800 to 33,000 (+51%); TikTok 8,000 to 11,042 (+38%); Edikted collab Reel 454,551 views and 2,921 shares.
+- MediKeeper: white paper release (Nov. 2025) 399 syndicated pickups; Wexer release (Feb. 2026) about 300; 700+ combined; 10+ markets applies to both. Inc. covered the white paper Nov. 20, 2025.
+- Case 03 (Sarah Sannes Law): 13.4K search impressions Sept. to Nov. 2026; 209 in the 80 days before launch (Search Console, read Dec. 2, 2026); PageSpeed SEO score 100 (Dec. 2026).
 - Chiara Project: IEEE Baja California (Aug. 2025), World One Health Congress (Oct. 2025), COP30 (Nov. 2025), all virtual.
 
 ## Design tokens (V10, "Sea Glass")
-- Ground: ivory to silver-blue gradient; pearl-blue folder cards.
-- Accent: black cherry `#4A1222`, used only for metrics and labels.
-- Ink: `#202027`.
-- Type: Bodoni Moda (headings), Inter Tight (body), Pinyon Script (one accent word only).
-- Decor (pearls, lace, chrome stars) at edges only, never behind text.
-- Case study overlay: results strip, then "The brief / What I did / What happened"; Prev, Next, Close.
+- Ground: #FCFCFD to #EEF0F2 to #E2E5E9 gradient with a white glow top right. Footer #2A3744.
+- Ink #1B2027; secondary text #2F3945 and #46505C; rules #A8AEB5.
+- Accent: black cherry #4A1222, for metrics, labels and the one italic accent word in a heading.
+- Type: Bodoni Moda (headings, italic accent word), Inter Tight (body). Headlines cap at 64 px; labels 16 px; buttons 15 px.
+- Layout: 1320 px content column; side padding 40 px, 22 px under 640 px wide.
+- No hero photo, no floating bubbles or decorations.
