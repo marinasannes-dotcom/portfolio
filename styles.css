@@ -546,3 +546,25 @@ figcaption { font-size: 16px; letter-spacing: .1em; text-transform: uppercase; c
   .about-hero, .edu-grid { grid-template-columns: 1fr; gap: 40px; }
   .job { grid-template-columns: 1fr; gap: 8px; }
 }
+
+/* ----- Writing ----- */
+.wr-intro { padding-bottom: 56px; }
+.wr-intro .eyebrow { font-size: 15px; }
+.wr-intro .intro-text { margin-top: 28px; max-width: 680px; }
+.wr-list { padding-bottom: 88px; }
+.wr-item > .acc-bar { padding: 28px 0; }
+.wr-row { display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 32px; align-items: start; width: 100%; text-align: left; }
+.wr-meta { margin: 0; display: flex; flex-direction: column; gap: 6px; font-size: 16px; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+.wr-kind { color: var(--cherry); }
+.wr-main { display: flex; flex-direction: column; gap: 10px; }
+.wr-title { margin: 0; font-family: var(--serif); font-weight: 400; font-size: 26px; line-height: 1.18; }
+.wr-summary { margin: 0; max-width: 640px; font-size: 16px; line-height: 1.55; color: var(--ink-2); }
+.wr-static { padding: 28px 0 40px; }
+.wr-static .wr-main { gap: 14px; }
+.wr-links { margin: 0; display: flex; flex-wrap: wrap; gap: 24px; font-size: 16px; }
+@media (max-width: 860px) {
+  .wr-row { grid-template-columns: 1fr; gap: 8px; }
+}
+@media (max-width: 640px) {
+  .wr-item > .acc-bar { flex-direction: column; align-items: flex-start; gap: 14px; }
+}
