@@ -9,7 +9,8 @@ Marina Sannes's marketing and communications portfolio. Static site on GitHub Pa
 - One folder per route, each with an `index.html`: `/`, `/work/`, `/work/gamma-phi-beta/`, `/work/medikeeper/`, `/work/web-redesign-seo/`, `/work/chiara-project/`, `/writing/`, `/about/`, `/contact/`. Paths are root-absolute (`/styles.css`).
 - Never put base64 images in HTML. Images live in `assets/` as files.
 - No analytics, trackers or third-party requests. Fonts are self-hosted in `assets/fonts/`.
-- Email never appears as plain text; `[data-mail]` buttons build the mailto link in `main.js`.
+- SEO files: `robots.txt`, `sitemap.xml` (update `lastmod` and add new routes), `404.html`. Social previews: `assets/og/*.jpg` (1200x630), one per case study plus `home.jpg` for the other pages.
+- Email never appears as plain text in the HTML source; `[data-mail]` buttons build the mailto link and `[data-mail-text]` / `[data-mail-copy]` show and copy the address, all assembled in `main.js`.
 - Accessible and responsive: semantic HTML, alt text, visible keyboard focus, labeled controls, works down to 320 px.
 
 ## Assets
@@ -21,7 +22,7 @@ Marina Sannes's marketing and communications portfolio. Static site on GitHub Pa
 - When the same asset exists twice, use the best-quality original and make one optimized copy.
 
 ## Copy rules (hard)
-- Copy and numbers come exactly from the canvas and the handoff docs. Do not add or change any claim.
+- Copy and numbers come from the canvas and the handoff docs, as revised in the Dec. 3, 2026 audit pass (PR "Audit fixes"); the repo's current copy now wins over the canvas wording. Do not add or change any claim.
 - No cum laude, no GPA. B.A. Journalism, Emphasis in Public Relations; Minor in Cultural Proficiency; SDSU, finished in three years.
 - No paid advertising claims. No invented or inflated metrics. No French.
 - No underperformance callouts.
@@ -39,8 +40,8 @@ Marina Sannes's marketing and communications portfolio. Static site on GitHub Pa
 
 ## Design tokens (V10, "Sea Glass")
 - Ground: #FCFCFD to #EEF0F2 to #E2E5E9 gradient with a white glow top right. Footer #2A3744.
-- Ink #1B2027; secondary text #2F3945 and #46505C; rules #A8AEB5.
+- Ink #1B2027; secondary text #232B35 and #3A4450 (darkened for readability); rules #A8AEB5.
 - Accent: black cherry #4A1222, for metrics, labels and the one italic accent word in a heading.
-- Type: Bodoni Moda (headings, italic accent word), Inter Tight (body). Headlines cap at 64 px; labels 16 px; buttons 15 px.
+- Type: Playfair Display at weight 500 (headings, italic accent word), Inter Tight at 450 (body; paragraphs 17 px). Bodoni Moda was replaced Dec. 3, 2026 because its hairlines were too thin to read. Headlines cap at 64 px; labels 16 px; buttons 15 px.
 - Layout: 1320 px content column; side padding 40 px, 22 px under 640 px wide.
 - No hero photo, no floating bubbles or decorations.
