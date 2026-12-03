@@ -507,3 +507,42 @@ figcaption { font-size: 16px; letter-spacing: .1em; text-transform: uppercase; c
 .slides figcaption { color: var(--muted); }
 .link-row { margin: 28px 0 0; display: flex; flex-wrap: wrap; gap: 28px; }
 .visit-link--15 { font-size: 15px; }
+
+/* ===== About ===== */
+.nowrap { white-space: nowrap; }
+.about-hero {
+  padding-top: 48px; padding-bottom: 88px;
+  display: grid; grid-template-columns: minmax(0, 434px) minmax(0, 1fr); gap: 72px; align-items: start;
+}
+.about-photo {
+  width: 100%; height: auto; display: block; border-radius: 10px; background: #fff;
+  box-shadow: 0 24px 40px -26px rgba(40, 55, 70, .45);
+}
+.about-hero .about-photo { max-width: 434px; }
+.about-photo--edu { max-width: 340px; }
+.about-bio { margin-top: 32px; display: flex; flex-direction: column; gap: 18px; max-width: 620px; font-size: 19px; line-height: 1.6; color: var(--ink-2); }
+.about-bio p { margin: 0; }
+.about-section { padding-bottom: 88px; }
+.about-head {
+  display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 12px;
+  border-top: 1px solid var(--rule); padding-top: 28px; margin-bottom: 32px;
+}
+.jobs { list-style: none; margin: 0; padding: 0; border-bottom: 1px solid var(--rule); }
+.job { display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 32px; padding: 24px 0; border-top: 1px solid var(--rule); }
+.job-date { margin: 0; font-size: 16px; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+.job-org { margin: 0; font-family: var(--serif); font-weight: 400; font-size: 24px; line-height: 1.2; }
+.job-role { margin: 6px 0 0; font-size: 15px; letter-spacing: .08em; text-transform: uppercase; color: var(--cherry); }
+.job-role span { color: var(--muted); }
+.job-text { margin: 10px 0 0; max-width: 640px; font-size: 16px; line-height: 1.55; color: var(--ink-2); }
+.edu-grid { display: grid; grid-template-columns: minmax(0, 340px) minmax(0, 1fr); gap: 72px; align-items: start; }
+.edu-list { display: flex; flex-direction: column; gap: 36px; }
+.edu-list p { margin: 10px 0 0; font-size: 16px; line-height: 1.6; color: var(--ink-2); }
+.edu-school { margin: 0; font-family: var(--serif); font-weight: 400; font-size: 26px; line-height: 1.2; }
+.edu-list .edu-courses { margin: 0; line-height: 1.7; }
+.skill-label { margin: 0 0 10px; font-weight: 700; font-size: 16px; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+.skills { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 36px 48px; }
+.skills p { margin: 0; font-size: 16px; line-height: 1.7; }
+@media (max-width: 860px) {
+  .about-hero, .edu-grid { grid-template-columns: 1fr; gap: 40px; }
+  .job { grid-template-columns: 1fr; gap: 8px; }
+}
