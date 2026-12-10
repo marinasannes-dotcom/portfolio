@@ -1025,3 +1025,17 @@ figcaption, .screen figcaption, .slides figcaption, .four figcaption, .doc-video
   .split-section .partners-list--co { margin-top: 24px; }
 }
 @media (max-width: 900px) { .case-hero > .case-hero-art { width: 150px; margin: 0 0 20px; justify-self: start; } }
+
+/* ----- Very subtle frosted glass (Dec. 10, 2026): cards, chips and pills ----- */
+.status-card, .mini-card, .tiles--4 li, .case-results .results, .chip, .case-pill:not(.is-current), .doc-img--center {
+  -webkit-backdrop-filter: blur(8px) saturate(1.05); backdrop-filter: blur(8px) saturate(1.05);
+}
+.status-card, .mini-card, .tiles--4 li, .case-results .results {
+  background: rgba(255,255,255,.5);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.75), 0 1px 2px rgba(40,55,70,.05);
+}
+.chip { background: rgba(255,255,255,.5); box-shadow: inset 0 1px 0 rgba(255,255,255,.7); }
+.case-pill:not(.is-current) { background: rgba(255,255,255,.4); box-shadow: inset 0 1px 0 rgba(255,255,255,.7); }
+@media (prefers-reduced-transparency: reduce) {
+  .status-card, .mini-card, .tiles--4 li, .case-results .results, .chip, .case-pill { -webkit-backdrop-filter: none; backdrop-filter: none; background: rgba(255,255,255,.85); }
+}
