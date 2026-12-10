@@ -1124,3 +1124,12 @@ figcaption, .screen figcaption, .slides figcaption, .four figcaption, .doc-video
   .partners-list--small { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 @media (min-width: 1000px) { .partners-list--small { grid-template-columns: repeat(6, minmax(0, 1fr)); } }
+
+/* Home case cards: left-aligned like the rest of the site */
+.card { text-align: left; align-items: flex-start; }
+.card .folder { align-self: stretch; }
+.card-meta { align-items: flex-start; }
+.card .chip-row { justify-content: flex-start; }
+.card-metric-row { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; }
+.card-metric-row .card-cap { font-size: 14px; letter-spacing: 0; text-transform: none; color: var(--muted); }
+.card .folder { justify-content: flex-start; }
