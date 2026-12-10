@@ -762,6 +762,108 @@ a.ct-mail-btn { display: inline-block; text-decoration: none; }
 @media (max-width: 640px) { .ct-intro { grid-template-columns: 1fr; gap: 24px; } .ct-photo { max-width: 220px; } }
 .ct-intro .avail { margin: 16px 0 18px; }
 
+/* ======================================================================
+   Design system pass (Dec. 10, 2026). One set of rules for every page.
+   Spacing: 8 px grid; sections 88 px apart (64 px on phones).
+   Type: display 64; h2 40; list and card titles 26; body 17; captions 16; meta 14 to 16.
+   Stats: one style (number, plain caption, hairline on the left).
+   Cards: one style (12 px radius, 1 px rule, frosted white).
+   Dividers: only between list rows, under case facts and under the hero stats.
+   ====================================================================== */
+:root { --sec: 88px; --gap: 24px; --card-bg: rgba(255,255,255,.55); --measure: 66ch; }
+
+/* Section rhythm */
+.case-section, .case-section--64, .case-section--88, .about-section, .wr-list, .ct-section, .case-site, .doc-view { padding-bottom: var(--sec); }
+.case-gallery { padding-top: 0; }
+.case-results, .case-results--56 { padding-bottom: 64px; }
+.band-inner, .band-inner--88 { padding-top: var(--sec); padding-bottom: var(--sec); }
+.case-site { padding-top: 0; }
+.case-head, .case-head--36 { margin-bottom: 32px; align-items: baseline; }
+.about-head, .section-head { padding-top: 0; border-top: 0; margin-bottom: 32px; }
+.split--media-last { margin-top: 56px; }
+.list-label { margin: 56px 0 20px; }
+
+/* Headings */
+.h2, .case-h2 { font-size: 40px; line-height: 1.15; }
+.case-h3 { font-size: 28px; line-height: 1.2; }
+.acc-title, .wr-title, .job-org, .edu-school { font-size: 26px; line-height: 1.2; }
+.row-title { font-size: 30px; }
+.card-title { font-size: 24px; }
+.partner h3 { font-size: 22px; }
+
+/* Labels and meta: one tracking value, sentence-weight captions */
+.eyebrow, .case-head-note, .section-note, .case-head-note--lg, .case-head-note--band { font-size: 14px; letter-spacing: .12em; }
+.fact-label, .skill-label, .results-label, .tk-label { font-size: 14px; letter-spacing: .12em; }
+.acc-meta, .t-date, .job-date, .wr-meta, .ct-label, .case-sub, figcaption, .list-label, .carousel-note { font-size: 14px; letter-spacing: .1em; }
+.card-kicker { font-size: 14px; letter-spacing: .12em; }
+.card-metric { font-size: 15px; letter-spacing: .1em; }
+.job-role, .acc-action, .read-link a, .case-back, .case-pill, .site-nav, .pill, .btn, .ct-btn, .ct-copy-btn, .ct-mail-btn, .text-link, .visit-link, .tab { letter-spacing: .08em; }
+
+/* Body copy: one size, one measure */
+.split-body p, .brief-cols p, .doc-text p, .case-facts p, .job-text, .wr-summary, .edu-list p, .skills p, .exec-intro, .exec-outro, .exec-list, .result-list, .next-text, .steps-cap, .project-line, .flow p { font-size: 17px; line-height: 1.6; }
+.split-body p, .brief-cols p, .doc-text p, .job-text, .wr-summary, .steps-cap, .exec-intro, .exec-outro, .project-line { max-width: var(--measure); }
+
+/* Cards: one style */
+.status-card, .mini-card, .tiles--4 li, .card-box {
+  border: 1px solid var(--rule); border-radius: 12px; background: var(--card-bg); box-shadow: none;
+}
+.status-card { padding: 24px; gap: 12px; }
+.mini-card, .tiles--4 li { padding: 18px 20px; }
+
+/* Stats: one style. Hairline on the left, serif number, plain caption */
+.stats, .results, .reel-stats, .pair-stats, .tiles--3, .growth-strip { gap: 32px 0; }
+.stats { margin-top: 56px; padding-top: 0; border-top: 0; text-align: left; }
+.results { padding: 0; border: 0; gap: 32px 0; }
+.stats > li, .results > li, .reel-stats > li, .pair-stats > li, .tiles--3 > li {
+  border: 0; border-left: 1px solid var(--rule); border-radius: 0; background: none;
+  padding: 4px 28px 4px 24px; display: flex; flex-direction: column; gap: 6px;
+}
+.stat-value, .result-num { font-size: 48px; line-height: 1.05; }
+.result-num--40, .stat-num { font-size: 40px; line-height: 1.1; }
+.stat-label, .stat-cap, .tiles .stat-cap { font-family: var(--sans); font-size: 16px; line-height: 1.4; letter-spacing: 0; text-transform: none; color: var(--ink-2); }
+.results--snug .stat-cap { letter-spacing: 0; }
+.stat-link { display: block; }
+.tiles--3 { margin-top: 16px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 170px), 1fr)); }
+.case-note { font-size: 15px; }
+
+/* Steps and flow are not sequences: no numbers */
+.steps li::before, .flow > li::before { content: none; }
+.steps li { padding-top: 12px; font-size: 17px; }
+.flow > li { padding-top: 14px; }
+
+/* Bands: a flat soft tint instead of a hard gradient block */
+.band { background: rgba(42,55,68,.055); }
+.band .stat-cap, .band .fact-label { color: var(--ink-2); }
+
+/* Home: fewer rules */
+.folders { border-bottom: 0; padding-bottom: 0; }
+.now-toolkit { border-top: 0; padding-top: 0; margin-top: 64px; }
+.see-all { margin-top: 24px; }
+.partners { border-top: 0; margin-top: 72px; padding-top: 0; }
+.work .now-toolkit { margin-top: 64px; }
+
+/* Lists: rows share one rhythm */
+.job, .timeline li, .ct-row { padding: 24px 0; }
+.wr-item > .acc-bar, .acc-bar { padding: 28px 0; }
+.rows .row { padding: 32px 0; }
+
+/* Tablist, video and image grids */
+.three, .four { margin-top: 40px; }
+
+@media (max-width: 640px) {
+  :root { --sec: 64px; }
+  .h2, .case-h2 { font-size: 32px; }
+  .case-h3 { font-size: 24px; }
+  .stat-value, .result-num { font-size: 40px; }
+  .acc-title, .wr-title, .job-org, .edu-school, .row-title { font-size: 24px; }
+  .stats > li, .results > li, .reel-stats > li, .pair-stats > li, .tiles--3 > li { padding-left: 18px; }
+  .stats, .results { grid-template-columns: 1fr 1fr; }
+  .case-facts { margin-top: 28px; }
+}
+@media (max-width: 400px) {
+  .stats, .results { grid-template-columns: 1fr; }
+}
+
 /* ----- Styling cleanup (Dec. 10, 2026) ----- */
 /* Home case cards: equal-height cards so chips and buttons line up across the row */
 .folders > li { display: flex; }
@@ -791,3 +893,10 @@ a.ct-mail-btn { display: inline-block; text-decoration: none; }
 .folders { align-items: stretch; }
 @media (min-width: 900px) { .now-toolkit--3 { align-content: start; } }
 @media (min-width: 900px) { .now-toolkit--3 { grid-template-rows: auto 1fr; } }
+.brief-cols > div { gap: 12px; }
+.brief-cols .pull p { font-size: 24px; line-height: 1.35; max-width: none; }
+.work { padding-top: 24px; }
+.brief-cols > div > h3:not(:first-child), .brief-cols > div > .fact-label:not(:first-child) { margin-top: 16px; }
+.case-results { padding-top: 8px; }
+.chip-line { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; margin-top: 12px; font-size: 16px; line-height: 1.5; }
+.brief-grid .chip-line { margin-top: 12px; }
