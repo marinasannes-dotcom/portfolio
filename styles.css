@@ -908,3 +908,64 @@ a.ct-mail-btn { display: inline-block; text-decoration: none; }
 .ct-row { align-items: center; }
 .ct-label { padding-top: 0; }
 @media (max-width: 860px) { .ct-row { align-items: start; } }
+
+/* ======================================================================
+   Case study pass (Dec. 10, 2026): hero, figures, quotes, lists, footer nav
+   ====================================================================== */
+/* Hero: one stack, one rhythm */
+.case-strip { padding-bottom: 8px; }
+.case-hero { padding-top: 56px; padding-bottom: 48px; }
+.case-hero .eyebrow { margin-bottom: 16px; }
+.case-hero .case-sub { margin: 24px 0 0; }
+.case-hero .case-role-line { margin: 8px 0 0; }
+.case-hero .case-tagline { margin: 24px 0 0; }
+.case-hero .chip-row--lead { margin: 20px 0 0; }
+.case-hero .cta-row, .case-hero .visit { margin-top: 28px; }
+.case-hero .case-facts { margin-top: 40px; padding-top: 28px; gap: 28px 56px; }
+.case-hero .link-row { margin-top: 24px; }
+.case-section > .case-head, .band-inner > .case-head { padding-top: 0; }
+.case-gallery { padding-top: var(--sec); }
+
+/* Figures: one corner radius, quiet captions */
+.three img, .masonry img, .graphic-grid img, .season-strip img, .slides img, .doc-img, .vid,
+.doc-video video, .screen-frame, .about-photo, .ct-photo, .doc-scroll { border-radius: 12px; }
+figcaption, .screen figcaption, .slides figcaption, .four figcaption, .doc-video figcaption {
+  font-size: 15px; letter-spacing: 0; text-transform: none; color: var(--ink-2); line-height: 1.4;
+}
+.masonry figure, .graphic-grid figure, .video-grid figure, .four figure { gap: 10px; }
+.masonry, .masonry--240, .masonry--260 { column-gap: 24px; }
+.masonry figure, .graphic-grid figure { margin-bottom: 24px; }
+.video-grid, .graphic-grid, .three, .four, .slides { gap: 24px; }
+.video-grid { row-gap: 32px; }
+.three img, .masonry img, .graphic-grid img, .four img { box-shadow: none; }
+.gallery-line { margin: 0 0 32px; }
+
+/* Lists inside case studies */
+.exec-list { columns: 2 340px; column-gap: 56px; display: block; max-width: none; }
+.exec-list li { break-inside: avoid; margin: 0 0 16px; }
+.exec-intro, .exec-outro { max-width: none; }
+.exec-outro { margin-top: 24px; }
+.result-groups { gap: 48px 56px; }
+
+/* Pull quotes: one treatment (rule on the left, serif text) */
+.pull-quote { margin-top: 0; padding-left: 24px; border-left: 3px solid var(--cherry); }
+.pull-quote blockquote p, .brief-cols .pull p { font-size: clamp(22px, 2.2vw, 28px); line-height: 1.35; }
+.pull { margin: 0; }
+.case-quote { padding-bottom: var(--sec); }
+
+/* Previous/next footer nav on case pages and other inner pages */
+.site-footer--simple { padding-top: 64px; padding-bottom: 64px; }
+.site-footer--simple .footer-inner { gap: 16px 48px; align-items: baseline; }
+.footer-back { font-size: 16px; }
+.footer-big { font-size: 28px; line-height: 1.25; text-align: right; }
+.footer-big:hover { text-decoration: underline; text-underline-offset: 6px; }
+@media (max-width: 640px) {
+  .case-hero { padding-top: 40px; padding-bottom: 32px; }
+  .case-hero .case-facts { margin-top: 32px; }
+  .site-footer--simple .footer-inner { flex-direction: column-reverse; align-items: flex-start; }
+  .footer-big { font-size: 24px; text-align: left; }
+  .exec-list { columns: 1; }
+  .case-gallery { padding-top: var(--sec); }
+}
+.band + .case-section, .band + section, .band + .case-gallery { padding-top: var(--sec); }
+@media (max-width: 640px) { .case-hero { padding-bottom: 56px; } .case-results { padding-bottom: 48px; } }
