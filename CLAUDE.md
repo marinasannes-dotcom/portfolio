@@ -26,17 +26,17 @@ Marina Sannes's marketing and communications portfolio. Static site on GitHub Pa
 - No cum laude, no GPA. B.A. Journalism, Emphasis in Public Relations; Minor in Cultural Proficiency; SDSU, finished in three years.
 - No paid advertising claims. No invented or inflated metrics. No French.
 - No underperformance callouts.
-- Roya.com: one "Now" line and an About timeline entry only. No Roya stats, client names or counts.
+- Roya.com: one "Now" line and an About timeline entry only. No Roya stats, client names or counts; "many of them medical practices" is approved.
 - Conscious Living PR: About timeline and résumé only.
 - Conferences were presented virtually. Say so.
 - Case 03: no outcomes or rankings claims; no "best, expert, specialist"; no testimonials.
 - AP style; semicolons welcome; em dashes and hyphens only when grammatically correct.
 
 ## Verified numbers
-- Gamma Phi Beta (GphiChella): 6.01M views, 277K shares, 99.2% non-follower reach; Instagram 21,800 to 33,000 (+51%); TikTok 8,000 to 11,042 (+38%); Edikted collab Reel 454,551 views and 2,921 shares.
+- Gamma Phi Beta (GphiChella): 6.1M lifetime views, 281.9K shares, 99.2% non-follower reach; growth strip shows only Oct. 25, 2025 (2.49M) and Dec. 9, 2025 (3.78M), with no 2026 figures highlighted; Instagram 21,800 to 33,000 (+51%); TikTok 8,000 to 11,042 (+38%); Edikted collab Reel more than 475K views and 2.9K shares. KATSEYE TikTok: "the team made it" (never claim the idea or the filming); GphiChella: Marina came up with the idea and led the team.
 - MediKeeper: white paper release (Nov. 2025) 399 syndicated pickups; Wexer release (Feb. 2026) about 300; 700+ combined; 10+ markets applies to both. Inc. covered the white paper Nov. 20, 2025.
-- Case 03 (Sarah Sannes Law): 13.4K search impressions Sept. to Nov. 2026; 209 in the 80 days before launch (Search Console, read Dec. 2, 2026); PageSpeed SEO score 100 (Dec. 2026).
-- Chiara Project: IEEE Baja California (Aug. 2025), 4th International One-Health Conference (Rome, Oct. 2025), COP30 (Nov. 2025), all virtual.
+- Case 03 (Sarah Sannes Law): 13.4K search impressions Sept. 2 to Dec. 2, 2026; 209 from Jun. 1 to Aug. 19, 2026, before the new site (Search Console, read Dec. 2, 2026); the client is Marina's mom, Sarah Sannes; PageSpeed SEO score 100 (Dec. 2026).
+- Chiara Project: two conference papers (nearly the same paper for two conferences); 4th International One-Health Conference (Rome, Sept. 30 to Oct. 2, 2025), IEEE Baja California (Tijuana, Oct. 2025), COP30 (Nov. 2025), all virtual.
 
 ## Design tokens (V10, "Sea Glass")
 - Ground: #FCFCFD to #EEF0F2 to #E2E5E9 gradient with a white glow top right. Footer #2A3744.
