@@ -36,11 +36,11 @@ Marina Sannes's marketing and communications portfolio. Static site on GitHub Pa
 - Relocation: say only "open to relocating." Do not name San Francisco or any city other than San Diego anywhere on the public site. Keep it vague so anyone can see themselves hiring her.
 - Hosted documents: do not send visitors to Google Drive. Host viewable and downloadable copies on this site. Unlisted pages use `<meta name="robots" content="noindex">`, stay out of `sitemap.xml` and are not linked from the nav. Files come from Drive "Portfolio Assets".
 - Olympic College does not appear on the site. It was a high school dual enrollment program through which she earned her AA; do not show it as a school or imply a degree path.
-- "6M+" is the Home and About stat and is labeled "lifetime views"; Case 01 keeps 6.1M and the Dec. 9 growth strip is unchanged.
+- "6M+" is the Home and About stat and is labeled "lifetime views"; Case 01 also says 6M+ (changed from 6.1M on Dec. 10) and the Dec. 9 growth strip is unchanged.
 - "Selected Work" as a header or label becomes "Case Studies."
 
 ## Verified numbers
-- Gamma Phi Beta (GphiChella): 6.1M lifetime views, 281.9K shares, 99.2% non-follower reach; growth strip shows only Oct. 25, 2025 (2.49M) and Dec. 9, 2025 (3.78M), with no 2026 figures highlighted; Instagram 21,800 to 33,000 (+51%); TikTok 8,000 to 11,042 (+38%); Edikted collab Reel more than 475K views and 2.9K shares. KATSEYE TikTok: "the team made it" (never claim the idea or the filming); GphiChella: Marina came up with the idea and led the team.
+- Gamma Phi Beta (GphiChella): 6M+ lifetime views, 281.9K shares, 99.2% non-follower reach; growth strip shows only Oct. 25, 2025 (2.49M) and Dec. 9, 2025 (3.78M), with no 2026 figures highlighted; Instagram 21,800 to 33,000 (+51%); TikTok 8,000 to 11,042 (+38%); Edikted collab Reel more than 475K views and 2.9K shares. KATSEYE TikTok: "the team made it" (never claim the idea or the filming); GphiChella: Marina came up with the idea and led the team.
 - MediKeeper: white paper release (Nov. 2025) 399 syndicated pickups; Wexer release (Feb. 2026) about 300; 700+ combined; 10+ markets applies to both. Inc. covered the white paper Nov. 20, 2025.
 - Case 03 (Sarah Sannes Law): 13.4K search impressions Sept. 2 to Dec. 2, 2026; 209 from Jun. 1 to Aug. 19, 2026, before the new site (Search Console, read Dec. 2, 2026); the client is Marina's mom, Sarah Sannes; PageSpeed SEO score 100 (Dec. 2026).
 - Chiara Project: two conference papers (nearly the same paper for two conferences); 4th International One-Health Conference (Rome, Sept. 30 to Oct. 2, 2025), IEEE Baja California (Tijuana, Oct. 2025), COP30 (Nov. 2025), all virtual.
