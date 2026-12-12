@@ -272,8 +272,8 @@ button{font:inherit;color:inherit}
 .frame:focus-visible{outline:var(--focus);outline-offset:var(--focus-offset)}
 .frame .scroll{height:100%;overflow-y:auto}
 .frame .scroll img{width:100%}
-.frame--m{border-radius:22px;padding:10px}
-.frame--m .scroll{border-radius:14px}
+.frame--m{border-radius:0;padding:10px}
+.frame--m .scroll{border-radius:0}
 .setup{display:grid;grid-template-columns:340px minmax(0,1fr);gap:64px}
 .spec{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 40px}
 .spec li{display:flex;flex-direction:column;padding:18px 0 22px;border-top:1px solid var(--line)}
@@ -497,8 +497,9 @@ button{font:inherit;color:inherit}
 }
 @media (max-width:420px){
   .folders{grid-template-columns:1fr 1fr;gap:20px 12px}
-  .card .lab{font-size:12px}
+  .card .lab{font-size:13px}
 }
+@media (max-width:340px){.folders{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{transition-duration:.01ms!important;transition-delay:0s!important;animation:none!important;scroll-behavior:auto!important}
   @view-transition{navigation:none}
@@ -508,6 +509,6 @@ button{font:inherit;color:inherit}
   .imp .nums{gap:20px}
   .imp .lnum[style*="72px"]{font-size:56px!important}
   .chart .cv{font-size:15px}
-  .chart .lb{font-size:11px;letter-spacing:.06em}
+  .chart .lb{font-size:13px;letter-spacing:.04em}
   .chart .divider span{display:none}
 }
